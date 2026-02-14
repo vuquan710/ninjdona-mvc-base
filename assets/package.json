@@ -1,0 +1,26 @@
+{
+  "name": "mvc-woo-theme-assets",
+  "version": "1.0.0",
+  "description": "Assets build for MVC WooCommerce Theme",
+  "scripts": {
+    "dev": "concurrently \"npm run sass:watch\" \"npm run tailwind:watch\"",
+    "build": "npm run tailwind:build && npm run sass:build",
+    "sass:watch": "sass --watch css/main.scss:css/temp/compiled.css --style=expanded",
+    "sass:build": "sass css/main.scss:css/temp/compiled.css --style=expanded",
+    "tailwind:watch": "tailwindcss -i css/temp/compiled.css -o css/dist/style.css --watch",
+    "tailwind:build": "npm run sass:build && tailwindcss -i css/temp/compiled.css -o css/dist/style.css --minify"
+  },
+  "keywords": [
+    "wordpress",
+    "woocommerce",
+    "tailwind",
+    "scss"
+  ],
+  "author": "Your Name",
+  "license": "GPL-2.0-or-later",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "sass": "^1.70.0",
+    "tailwindcss": "^3.4.0"
+  }
+}

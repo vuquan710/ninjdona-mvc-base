@@ -1,0 +1,59 @@
+// Card Components
+
+.card {
+  @apply bg-white rounded-lg shadow-md overflow-hidden;
+  transition: box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    @apply shadow-xl;
+  }
+}
+
+.card-header {
+  @apply p-6 border-b border-gray-200;
+}
+
+.card-body {
+  @apply p-6;
+}
+
+.card-footer {
+  @apply p-6 border-t border-gray-200 bg-gray-50;
+}
+
+.card-title {
+  @apply text-xl font-bold mb-2;
+}
+
+.card-subtitle {
+  @apply text-gray-600 text-sm;
+}
+
+.card-image {
+  @apply w-full h-48 object-cover;
+}
+
+// Variants
+.card-compact {
+  .card-body {
+    @apply p-4;
+  }
+}
+
+.card-bordered {
+  @apply border border-gray-200;
+}
+
+.card-flat {
+  @apply shadow-none;
+}
+
+// Hover effects
+.card-hover {
+  transition: transform 300ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    @apply shadow-2xl;
+    transform: translateY(-4px);
+  }
+}

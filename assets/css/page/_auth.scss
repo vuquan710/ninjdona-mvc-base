@@ -1,0 +1,179 @@
+.mvc-auth {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 2.5rem 1rem 3rem;
+}
+
+.mvc-auth__hero {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.mvc-auth__eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.mvc-auth__title {
+  margin-top: 0.5rem;
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  line-height: 1.2;
+  font-weight: 700;
+  color: #111827;
+}
+
+.mvc-auth__subtitle {
+  max-width: 38rem;
+  margin: 0.75rem auto 0;
+  color: #4b5563;
+}
+
+.mvc-auth__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.mvc-auth__card {
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.mvc-auth__card--accent {
+  border-color: #dbeafe;
+  background: linear-gradient(145deg, #eff6ff 0%, #ffffff 100%);
+}
+
+.mvc-auth__card-title {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  color: #111827;
+}
+
+.mvc-auth__card-text {
+  margin-top: 0.5rem;
+  color: #4b5563;
+}
+
+.mvc-auth__form {
+  margin-top: 1.25rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.mvc-auth__field {
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.mvc-auth__label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.mvc-auth__required {
+  color: #ef4444;
+}
+
+.mvc-auth__input {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 0.625rem;
+  padding: 0.7rem 0.85rem;
+  background-color: #fff;
+  color: #111827;
+}
+
+.mvc-auth__input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18);
+}
+
+.mvc-auth__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.mvc-auth__remember {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #374151;
+  font-size: 0.9rem;
+}
+
+.mvc-auth__checkbox {
+  width: 1rem;
+  height: 1rem;
+}
+
+.mvc-auth__link {
+  color: #2563eb;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.mvc-auth__link:hover {
+  color: #1d4ed8;
+}
+
+.mvc-auth__button {
+  border: 0;
+  border-radius: 0.625rem;
+  padding: 0.8rem 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.mvc-auth__button--primary {
+  color: #fff;
+  background: #2563eb;
+}
+
+.mvc-auth__button--primary:hover {
+  background: #1d4ed8;
+}
+
+.mvc-auth__button--dark {
+  color: #fff;
+  background: #111827;
+}
+
+.mvc-auth__button--dark:hover {
+  background: #030712;
+}
+
+.mvc-auth__notice {
+  margin: 0;
+  border: 1px solid #dbeafe;
+  border-radius: 0.625rem;
+  padding: 0.7rem 0.85rem;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 0.9rem;
+}
+
+@media (min-width: 1024px) {
+  .mvc-auth__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .mvc-auth__card {
+    padding: 2rem;
+  }
+}

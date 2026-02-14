@@ -1,0 +1,64 @@
+// Base imports
+@use 'base/reset';
+@use 'base/typography';
+
+// Component imports
+@use 'components/buttons';
+@use 'components/forms';
+@use 'components/cards';
+
+// WooCommerce imports
+@use 'woocommerce/products';
+@use 'woocommerce/cart';
+@use 'woocommerce/checkout';
+
+// Page imports
+@use 'page/auth';
+
+// Tailwind directives
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+// Base layer
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  
+  body {
+    @apply bg-white text-gray-900;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+// Components layer
+@layer components {
+  .container {
+    @apply mx-auto px-4;
+  }
+  
+  .prose {
+    @apply text-gray-700 leading-relaxed max-w-none;
+    
+    h1, h2, h3, h4, h5, h6 {
+      @apply font-bold text-gray-900 mb-4;
+    }
+    
+    p {
+      @apply mb-4;
+    }
+    
+    a {
+      @apply text-blue-600 hover:text-blue-800 underline;
+    }
+    
+    ul, ol {
+      @apply mb-4 ml-6 list-disc;
+    }
+    
+    li {
+      @apply mb-2;
+    }
+  }
+}
