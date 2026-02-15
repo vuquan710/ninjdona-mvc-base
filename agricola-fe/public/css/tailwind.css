@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@custom-variant lg (@media (min-width:1025px));
+@custom-variant max-lg (@media (max-width:1024px));
+@custom-variant lightm (&:where(.lightm, .lightm *));
+
+@theme {
+  --width-4-cols: calc(25% - 15px);
+  --color-amber: #f2c200;
+  --color-corn: #dcb000;
+  --color-merino: #faf7f0;
+  --color-gordons-green: #0a1108;
+  --color-gordons-green-20: rgb(10 17 8 / 20%);
+  --color-chicago: #615d58;
+  --color-celery: #92bb53;
+  --color-zorba: #9d9890;
+  --color-iron: #d2d3d5;
+  --color-heavy-metal: #282f27;
+  --color-westar: #dddad3;
+  --color-white-c: #ffffff;
+  --color-black-c: #000000;
+  --color-sub-white: #ffffffcc;
+  --text-10: 10px;
+  --text-15: 15px;
+  --text-17: 17px;
+  --text-19: 19px;
+  --text-21: 21px;
+  --text-22: 22px;
+  --text-27: 27px;
+  --text-30: 30px;
+  --text-50: 50px;
+  --text-56: 56px;
+  --leading-47: 47px;
+  --leading-57: 57px;
+  --padding-180: 180px;
+  --gap-90: 90px;
+  --text-32: 32px;
+  --leading-32: 40px;
+  --text-40: 40px;
+  --leading-40: 50px;
+  --radius-20: 20px;
+  --shadow-soft-light: 0 1px 6px rgba(0, 0, 0, 0.05);
+  --rotate-360: 360deg;
+  --width-85: 85%;
+}

@@ -1,0 +1,8 @@
+@use "sass:meta";
+
+@import "../vendor/font-awesome.min.css";
+@import "../vendor/jquery.fancybox.min.css";
+@import "../vendor/swiper-bundle.min.css";
+@import "../vendor/slick.css";
+@include meta.load-css("./scss/app");
+@import "../tailwind.css";

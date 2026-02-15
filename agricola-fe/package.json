@@ -1,0 +1,24 @@
+{
+  "name": "runai",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build && concurrently \"npm run watch:sass\" \"npm run watch:postcss\" \"vite\"",
+    "build": "sass public/css/main.scss:public/css/temp/compiled.css --style=expanded --source-map && postcss public/css/temp/compiled.css -o public/css/dist/style.css --map",
+    "watch:sass": "sass --watch public/css/main.scss:public/css/temp/compiled.css --style=expanded --source-map",
+    "watch:postcss": "postcss public/css/temp/compiled.css -o public/css/dist/style.css --map --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.17",
+    "autoprefixer": "^10.4.22",
+    "baseline-browser-mapping": "^2.9.19",
+    "concurrently": "^9.2.1",
+    "postcss": "^8.5.6",
+    "postcss-cli": "^11.0.1",
+    "postcss-import": "^16.1.0",
+    "sass": "^1.83.0",
+    "tailwindcss": "^4.1.17",
+    "vite": "^6.4.1"
+  }
+}
+
